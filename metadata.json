@@ -1,0 +1,5 @@
+{
+  "name": "RT ThermoMorph: Interactive Temp Converter",
+  "description": "A fluid, visual temperature conversion tool featuring real-time scale synchronization, dynamic color mapping, and AI-powered weather-appropriate style advice.",
+  "requestFramePermissions": []
+}
